@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Animated Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div class="floating-symbols">
+        <div class="symbol symbol-plus">+</div>
+        <div class="symbol symbol-minus">−</div>
+        <div class="symbol symbol-multiply">×</div>
+        <div class="symbol symbol-divide">÷</div>
+        <div class="symbol symbol-plus-2">+</div>
+        <div class="symbol symbol-minus-2">−</div>
+        <div class="symbol symbol-multiply-2">×</div>
+        <div class="symbol symbol-divide-2">÷</div>
+    </div>
+
+
+    <div id="initialView">
+        <h1>Calculator</h1>
+        <button class="open-btn" id="openBtn">Click here to open Calculator</button>
+    </div>
+
+  
+    <div id="calculator">
+        <div class="calc-container">
+            <div class="display" id="display">0</div>
+            <div class="buttons">
+                <button class="btn clear" onclick="clearDisplay()">C</button>
+                <button class="btn delete" onclick="deleteLast()">⌫</button>
+                <button class="btn operator" onclick="appendToDisplay('/')">/</button>
+                <button class="btn operator" onclick="appendToDisplay('*')">×</button>
+                
+                <button class="btn" onclick="appendToDisplay('7')">7</button>
+                <button class="btn" onclick="appendToDisplay('8')">8</button>
+                <button class="btn" onclick="appendToDisplay('9')">9</button>
+                <button class="btn operator" onclick="appendToDisplay('-')">-</button>
+                
+                <button class="btn" onclick="appendToDisplay('4')">4</button>
+                <button class="btn" onclick="appendToDisplay('5')">5</button>
+                <button class="btn" onclick="appendToDisplay('6')">6</button>
+                <button class="btn operator" onclick="appendToDisplay('+')">+</button>
+                
+                <button class="btn" onclick="appendToDisplay('1')">1</button>
+                <button class="btn" onclick="appendToDisplay('2')">2</button>
+                <button class="btn" onclick="appendToDisplay('3')">3</button>
+                <button class="btn operator" onclick="appendToDisplay('.')">.</button>
+                
+                <button class="btn equals" onclick="calculate()">=</button>
+                <button class="btn" onclick="appendToDisplay('0')">0</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
